@@ -7,7 +7,7 @@
 *    Risco: Alto
 
 **Requisito 02**
-*    Descrição: 
+*    Descrição: Cadastro de lojas na plataforma
 *    Classificação: RF (Requisito Funcional)
 *    Dependências:
 *    Esforço: Alto
