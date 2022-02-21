@@ -7,7 +7,7 @@
 *    Risco: Alto
 
 **Requisito 02**
-*    Descrição: Cadastro de lojas na plataforma
+*    Descrição: Cadastro de lojas 
 *    Classificação: RF (Requisito Funcional)
 *    Dependências:
 *    Esforço: Alto
@@ -15,7 +15,7 @@
 *    Risco: Alto
 
 **Requisito 03**
-*    Descrição: 
+*    Descrição: Cadastro de produtos
 *    Classificação: RF (Requisito Funcional)
 *    Dependências:
 *    Esforço: Alto
