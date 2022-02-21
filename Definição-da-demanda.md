@@ -1,0 +1,1 @@
+O objetivo do projeto é construir um site que centralize tanto a contratação de profissionais para desenvolvimento de software, consultoria, e outras áreas da tecnologia, quanto para que empresas consigam comprar softwares já desenvolvidos pelos profissionais da plataforma.
