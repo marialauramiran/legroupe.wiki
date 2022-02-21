@@ -7,7 +7,7 @@
 *    Risco: Alto
 
 **Requisito 02**
-*    Descrição: Usuário criar/alterar cadastro na plataforma
+*    Descrição: 
 *    Classificação: RF (Requisito Funcional)
 *    Dependências:
 *    Esforço: Alto
@@ -15,7 +15,7 @@
 *    Risco: Alto
 
 **Requisito 03**
-*    Descrição: Usuário criar/alterar cadastro na plataforma
+*    Descrição: 
 *    Classificação: RF (Requisito Funcional)
 *    Dependências:
 *    Esforço: Alto
@@ -23,7 +23,7 @@
 *    Risco: Alto
 
 **Requisito 04**
-*    Descrição: Usuário criar/alterar cadastro na plataforma
+*    Descrição: 
 *    Classificação: RF (Requisito Funcional)
 *    Dependências:
 *    Esforço: Alto
@@ -31,7 +31,7 @@
 *    Risco: Alto
 
 **Requisito 05**
-*    Descrição: Usuário criar/alterar cadastro na plataforma
+*    Descrição: 
 *    Classificação: RF (Requisito Funcional)
 *    Dependências:
 *    Esforço: Alto
@@ -39,7 +39,7 @@
 *    Risco: Alto
 
 **Requisito 06**
-*    Descrição: Usuário criar/alterar cadastro na plataforma
+*    Descrição: 
 *    Classificação: RF (Requisito Funcional)
 *    Dependências:
 *    Esforço: Alto
@@ -47,7 +47,7 @@
 *    Risco: Alto
 
 **Requisito 07**
-*    Descrição: Usuário criar/alterar cadastro na plataforma
+*    Descrição: 
 *    Classificação: RF (Requisito Funcional)
 *    Dependências:
 *    Esforço: Alto
@@ -55,7 +55,7 @@
 *    Risco: Alto
 
 **Requisito 08**
-*    Descrição: Usuário criar/alterar cadastro na plataforma
+*    Descrição: 
 *    Classificação: RF (Requisito Funcional)
 *    Dependências:
 *    Esforço: Alto
@@ -63,7 +63,7 @@
 *    Risco: Alto
 
 **Requisito 09**
-*    Descrição: Usuário criar/alterar cadastro na plataforma
+*    Descrição: 
 *    Classificação: RF (Requisito Funcional)
 *    Dependências:
 *    Esforço: Alto
@@ -71,7 +71,7 @@
 *    Risco: Alto
 
 **Requisito 10**
-*    Descrição: Usuário criar/alterar cadastro na plataforma
+*    Descrição: 
 *    Classificação: RF (Requisito Funcional)
 *    Dependências:
 *    Esforço: Alto
